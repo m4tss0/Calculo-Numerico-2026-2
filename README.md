@@ -13,7 +13,7 @@
 * 📚 **Livro de Apoio:** Python Programming And Numerical Methods: A Guide For Engineers And Scientists [Site oficial do livro](https://pythonnumericalmethods.studentorg.berkeley.edu/notebooks/Index.html)
 
 ### 📚 Atividades Extra
-* 📓**[Matemática Aplicada na Literatura] (./Minha Literatura Matemática.ipynb)**
+* 📓**[Matemática Aplicada na Literatura](./Minha%Literatura%Matemática.ipynb)**
 
 
 ### 💻 Atividades e Tarefas
